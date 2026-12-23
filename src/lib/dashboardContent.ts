@@ -48,6 +48,13 @@ export const resorts: Resort[] = [
         year: 2026,
         payoutCents: 186555, // $1,865.55
       },
+      {
+        id: "KL363330",
+        status: "Paid",
+        dateRange: "Jan 02, 2026 - Jan 09, 2026",
+        year: 2027,
+        payoutCents: 186555, // $1,865.55
+      },
     ],
   },
 
@@ -89,6 +96,13 @@ export const resorts: Resort[] = [
         year: 2026,
         payoutCents: 393755, // $3,937.55
       },
+      {
+        id: "KL363333",
+        status: "Paid",
+        dateRange: "Jun 05, 2026 - Jun 12, 2026",
+        year: 2027,
+        payoutCents: 393755, // $3,937.55
+      },
     ],
   },
 
@@ -128,6 +142,13 @@ export const resorts: Resort[] = [
         status: "Paid",
         dateRange: "Aug 09, 2026 - Aug 16, 2026",
         year: 2026,
+        payoutCents: 273693, // $2,736.93
+      },
+      {
+        id: "KL363334",
+        status: "Paid",
+        dateRange: "Aug 09, 2026 - Aug 16, 2026",
+        year: 2027,
         payoutCents: 273693, // $2,736.93
       },
     ],
